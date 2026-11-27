@@ -1,0 +1,17 @@
+{
+  "rules": [
+    {
+      "enabled": true,
+      "name": "Movetocool",
+      "type": "Lifecycle",
+      "definition": {
+        "actions": {
+          "baseBlob": {
+            "tierToCool": { "daysAfterModificationGreaterThan": 30 }
+          }
+        },
+        "filters": { "blobTypes": [ "blockBlob" ] }
+      }
+    }
+  ]
+}
